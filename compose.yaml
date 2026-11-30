@@ -1,0 +1,32 @@
+
+services:
+  air-quality-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: air-quality-pipeline:latest
+    container_name: air-quality-pipeline
+
+    restart: unless-stopped
+    init: true
+
+    environment:
+      AIR_QUALITY_DB_HOST: host.docker.internal
+      AIR_QUALITY_DB_PORT: "5432"
+      AIR_QUALITY_DB_NAME: air_quality_final
+      AIR_QUALITY_DB_USER: postgres
+      AIR_QUALITY_DB_PASSWORD: ${AIR_QUALITY_DB_PASSWORD:?Set AIR_QUALITY_DB_PASSWORD}
+
+    volumes:
+      - ./data:/app/data
+      - ./Step_3_Automated_Ingestion/reports:/app/Step_3_Automated_Ingestion/reports
+
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
