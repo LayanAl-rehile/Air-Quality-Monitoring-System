@@ -1,0 +1,16 @@
+{
+    "generated_at": "2026-12-02T17:58:48.821141",
+    "validation_results": {
+        "Total observations": 56138,
+        "Total measurements": 155954,
+        "Measurements with missing values": 59,
+        "Observations without location": 0,
+        "Locations with invalid latitude": 0,
+        "Locations with invalid longitude": 0,
+        "Observations with negative sampling rate": 0,
+        "Duplicate observations": 0,
+        "Duplicate measurements": 0,
+        "Sensors without sensor type": 0
+    },
+    "note": "REVIEW indicates records requiring attention. It does not automatically mean the data is incorrect."
+}
