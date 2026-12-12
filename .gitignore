@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Passwords and environment files
+.env
+.env.*
+!.env.example
+*.pem
+
+# Generated data
+data/raw/
+data/processed/
+
+# Database backups
+*.dump
+*.backup
+
+# Generated reports
+Step_3_Automated_Ingestion/reports/
+
+# Editor files
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+*.pyc

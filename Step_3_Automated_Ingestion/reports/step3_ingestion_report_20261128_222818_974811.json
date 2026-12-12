@@ -1,0 +1,1021 @@
+{
+  "step": "Step 3",
+  "summary": {
+    "v1": {
+      "processed": 14929,
+      "observations": 0,
+      "measurements": 0,
+      "errors": 0
+    },
+    "v2": {
+      "processed": 6911,
+      "observations": 0,
+      "measurements": 0,
+      "errors": 0
+    }
+  },
+  "issues": [
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487193411,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487192708,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487192354,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487191862,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487191134,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487191086,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487189237,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "timestamp",
+        "value": "'2026-11-25 15:15:57'"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P0",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P2",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N05",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N25",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N10",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "TS",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188259,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "temperature",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487188259,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487187834,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487187369,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487184167,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487183709,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487182638,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487182598,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487182274,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "timestamp",
+        "value": "2026-11-25T14:17:25.000"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487181556,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487179332,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487178808,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487177392,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176970,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176956,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176855,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176757,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176658,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176348,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176282,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487176268,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487175997,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487175927,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487175597,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487174950,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487174328,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487174074,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487173664,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487173445,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487172513,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487172477,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P0",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P2",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N05",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N25",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N10",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170813,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "TS",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487170079,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "timestamp",
+        "value": "'2026-11-25 15:13:28'"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168906,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P0",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P2",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N05",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N25",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N10",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168648,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "TS",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168611,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "temperature",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168611,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487168101,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487164802,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487164488,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487164109,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487164047,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487162918,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P1",
+        "value": "0,7"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487162918,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P2",
+        "value": "0,7"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487162818,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "temperature",
+        "value": "03,0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487162818,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "56,4"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487162186,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487161500,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "timestamp",
+        "value": "2026-11-25T14:14:53.000"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487160654,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487160631,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487159717,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487158812,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487158075,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487157309,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487157288,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487156219,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487156197,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487155514,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487155238,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487155224,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487155174,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487155115,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487191086,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487191134,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487176757,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487176855,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487176956,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487176970,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487187834,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487176268,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487176282,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487181677,
+      "reason": "Conflicting measurement value",
+      "details": {
+        "type": "pressure_at_sealevel",
+        "existing": "100969.94",
+        "incoming": "102493.73"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487182598,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487182638,
+      "reason": "Invalid or placeholder coordinates",
+      "details": {
+        "latitude": "0",
+        "longitude": "0"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487191465,
+      "reason": "Conflicting measurement value",
+      "details": {
+        "type": "pressure_at_sealevel",
+        "existing": "109265.7",
+        "incoming": "101568.25"
+      }
+    },
+    {
+      "file": "sensor_community_v2_20261125_142019.json",
+      "record_id": 31487191443,
+      "reason": "Conflicting measurement value",
+      "details": {
+        "type": "pressure_at_sealevel",
+        "existing": "109265.7",
+        "incoming": "101568.25"
+      }
+    }
+  ]
+}

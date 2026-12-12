@@ -1,0 +1,305 @@
+AIR QUALITY INTEGRATED PIPELINE
+Collection and database ingestion interval: 3600 seconds (60 minutes)
+
+Pipeline cycle started: 2026-12-09T09:34:31.227225+00:00
+
+STEP 3 - Automated Ingestion Pipeline
+Started: 2026-12-09T09:34:31.650566+00:00
+
+Running: step3_register_sources.py
+STEP 3 - Register Data Sources
+=============================================
+
+Registered data sources:
+ID: 1 | Source: Sensor.Community V1 | Version: V1
+ID: 2 | Source: Sensor.Community V2 | Version: V2
+ID: 5 | Source: Open-Meteo Weather | Version: v1
+ID: 15 | Source: Open-Meteo Historical Weather | Version: HISTORICAL_ICON_D2
+
+STEP 3 - Source registration successful.
+
+Collecting sensor source: V1
+
+Collecting Sensor.Community V1 data...
+Download attempt 1/4 for V1...
+Collection successful!
+Source: V1
+Records collected: 38787
+Saved file: /app/data/raw/sensor_community_v1_20261209_093435.json
+
+Collecting sensor source: V2
+
+Collecting Sensor.Community V2 data...
+Download attempt 1/4 for V2...
+Collection successful!
+Source: V2
+Records collected: 17581
+Saved file: /app/data/raw/sensor_community_v2_20261209_093442.json
+
+Running: step3_ingest_sensor_community.py
+STEP 3 - Sensor.Community Database Ingestion
+=======================================================
+
+Processing V1 ...
+Processed records: 14670
+New observations: 14651
+New measurements: 38405
+Insertion errors: 0
+
+Processing V2 ...
+Processed records: 6792
+New observations: 6758
+New measurements: 17609
+Insertion errors: 0
+
+Issues recorded: 83
+Report saved: /app/Step_3_Automated_Ingestion/reports/step3_ingestion_report_20261209_093840_389298.json
+
+STEP 3 - Ingestion completed.
+
+Running: step3_ingest_open_meteo.py
+STEP 3 - Open-Meteo Weather Ingestion
+==================================================
+OPEN-METEO HTTP ATTEMPT 1/4; estimated calls reserved: 1
+Open-Meteo collection successful!
+Hourly records received: 24
+Raw data saved: open_meteo_20261209_093841_279739.json
+
+Database insertion successful!
+Source ID: 5
+Location ID: 4158
+Hourly records processed: 24
+Weather observations inserted or updated: 24
+Unchanged existing observations were left untouched.
+
+STEP 3 - Open-Meteo ingestion completed.
+
+Running: step3_ingest_historical_weather_by_location.py
+STEP 3 - Location-specific historical weather ingestion
+=================================================================
+API model: icon_d2
+API endpoint: https://historical-forecast-api.open-meteo.com/v1/forecast
+Batch size: 25
+Dry run: False
+Mode: recent window (1 complete UTC days)
+Sensor observation date range: 2026-11-24 to 2026-12-09
+Weather request date range: 2026-12-08 to 2026-12-08
+Expected hourly records per location in window: 24
+Incomplete coordinate groups remaining: 4
+OPEN-METEO HTTP ATTEMPT 1/5; estimated calls reserved: 4
+Batch 1: 4 coordinate pairs, 144 location-hour rows prepared, 96 database rows inserted/updated; raw saved: open_meteo_historical_20261209_093847_473595_batch0001.json
+
+HISTORICAL WEATHER INGESTION SUMMARY
+=================================================================
+Coordinate batches completed: 1
+Weather rows prepared: 144
+Weather source ID: 15
+Database rows inserted/updated: 96
+Historical weather ingestion completed.
+Existing forecast weather source and rows were not modified.
+
+STEP 3 - Pipeline cycle completed.
+
+Integrated pipeline completed successfully.
+
+Cycle duration: 256.52 seconds.
+Waiting 3343.48 seconds for the next cycle...
+
+Pipeline cycle started: 2026-12-09T10:34:31.233036+00:00
+
+STEP 3 - Automated Ingestion Pipeline
+Started: 2026-12-09T10:34:31.431967+00:00
+
+Running: step3_register_sources.py
+STEP 3 - Register Data Sources
+=============================================
+
+Registered data sources:
+ID: 1 | Source: Sensor.Community V1 | Version: V1
+ID: 2 | Source: Sensor.Community V2 | Version: V2
+ID: 5 | Source: Open-Meteo Weather | Version: v1
+ID: 15 | Source: Open-Meteo Historical Weather | Version: HISTORICAL_ICON_D2
+
+STEP 3 - Source registration successful.
+
+Collecting sensor source: V1
+
+Collecting Sensor.Community V1 data...
+Download attempt 1/4 for V1...
+Collection successful!
+Source: V1
+Records collected: 38831
+Saved file: /app/data/raw/sensor_community_v1_20261209_103434.json
+
+Collecting sensor source: V2
+
+Collecting Sensor.Community V2 data...
+Download attempt 1/4 for V2...
+Collection successful!
+Source: V2
+Records collected: 17550
+Saved file: /app/data/raw/sensor_community_v2_20261209_103439.json
+
+Running: step3_ingest_sensor_community.py
+STEP 3 - Sensor.Community Database Ingestion
+=======================================================
+
+Processing V1 ...
+Processed records: 14691
+New observations: 14672
+New measurements: 38321
+Insertion errors: 0
+
+Processing V2 ...
+Processed records: 6785
+New observations: 6751
+New measurements: 17554
+Insertion errors: 0
+
+Issues recorded: 85
+Report saved: /app/Step_3_Automated_Ingestion/reports/step3_ingestion_report_20261209_103621_984012.json
+
+STEP 3 - Ingestion completed.
+
+Running: step3_ingest_open_meteo.py
+STEP 3 - Open-Meteo Weather Ingestion
+==================================================
+OPEN-METEO HTTP ATTEMPT 1/4; estimated calls reserved: 1
+Open-Meteo collection successful!
+Hourly records received: 24
+Raw data saved: open_meteo_20261209_103622_568685.json
+
+Database insertion successful!
+Source ID: 5
+Location ID: 4158
+Hourly records processed: 24
+Weather observations inserted or updated: 0
+Unchanged existing observations were left untouched.
+
+STEP 3 - Open-Meteo ingestion completed.
+
+Running: step3_ingest_historical_weather_by_location.py
+STEP 3 - Location-specific historical weather ingestion
+=================================================================
+API model: icon_d2
+API endpoint: https://historical-forecast-api.open-meteo.com/v1/forecast
+Batch size: 25
+Dry run: False
+Mode: recent window (1 complete UTC days)
+Sensor observation date range: 2026-11-24 to 2026-12-09
+Weather request date range: 2026-12-08 to 2026-12-08
+Expected hourly records per location in window: 24
+Incomplete coordinate groups remaining: 2
+OPEN-METEO HTTP ATTEMPT 1/5; estimated calls reserved: 2
+Batch 1: 2 coordinate pairs, 48 location-hour rows prepared, 48 database rows inserted/updated; raw saved: open_meteo_historical_20261209_103625_839478_batch0001.json
+
+HISTORICAL WEATHER INGESTION SUMMARY
+=================================================================
+Coordinate batches completed: 1
+Weather rows prepared: 48
+Weather source ID: 15
+Database rows inserted/updated: 48
+Historical weather ingestion completed.
+Existing forecast weather source and rows were not modified.
+
+STEP 3 - Pipeline cycle completed.
+
+Integrated pipeline completed successfully.
+
+Cycle duration: 114.72 seconds.
+Waiting 3485.28 seconds for the next cycle...
+
+Pipeline cycle started: 2026-12-09T11:34:31.234873+00:00
+
+STEP 3 - Automated Ingestion Pipeline
+Started: 2026-12-09T11:34:31.467589+00:00
+
+Running: step3_register_sources.py
+STEP 3 - Register Data Sources
+=============================================
+
+Registered data sources:
+ID: 1 | Source: Sensor.Community V1 | Version: V1
+ID: 2 | Source: Sensor.Community V2 | Version: V2
+ID: 5 | Source: Open-Meteo Weather | Version: v1
+ID: 15 | Source: Open-Meteo Historical Weather | Version: HISTORICAL_ICON_D2
+
+STEP 3 - Source registration successful.
+
+Collecting sensor source: V1
+
+Collecting Sensor.Community V1 data...
+Download attempt 1/4 for V1...
+Collection successful!
+Source: V1
+Records collected: 38802
+Saved file: /app/data/raw/sensor_community_v1_20261209_113436.json
+
+Collecting sensor source: V2
+
+Collecting Sensor.Community V2 data...
+Download attempt 1/4 for V2...
+Collection successful!
+Source: V2
+Records collected: 17558
+Saved file: /app/data/raw/sensor_community_v2_20261209_113441.json
+
+Running: step3_ingest_sensor_community.py
+STEP 3 - Sensor.Community Database Ingestion
+=======================================================
+
+Processing V1 ...
+Processed records: 14687
+New observations: 14667
+New measurements: 38410
+Insertion errors: 0
+
+Processing V2 ...
+Processed records: 6771
+New observations: 6737
+New measurements: 17527
+Insertion errors: 0
+
+Issues recorded: 94
+Report saved: /app/Step_3_Automated_Ingestion/reports/step3_ingestion_report_20261209_113630_183529.json
+
+STEP 3 - Ingestion completed.
+
+Running: step3_ingest_open_meteo.py
+STEP 3 - Open-Meteo Weather Ingestion
+==================================================
+OPEN-METEO HTTP ATTEMPT 1/4; estimated calls reserved: 1
+Open-Meteo collection successful!
+Hourly records received: 24
+Raw data saved: open_meteo_20261209_113630_798376.json
+
+Database insertion successful!
+Source ID: 5
+Location ID: 4158
+Hourly records processed: 24
+Weather observations inserted or updated: 14
+Unchanged existing observations were left untouched.
+
+STEP 3 - Open-Meteo ingestion completed.
+
+Running: step3_ingest_historical_weather_by_location.py
+STEP 3 - Location-specific historical weather ingestion
+=================================================================
+API model: icon_d2
+API endpoint: https://historical-forecast-api.open-meteo.com/v1/forecast
+Batch size: 25
+Dry run: False
+Mode: recent window (1 complete UTC days)
+Sensor observation date range: 2026-11-24 to 2026-12-09
+Weather request date range: 2026-12-08 to 2026-12-08
+Expected hourly records per location in window: 24
+Incomplete coordinate groups remaining: 0
+All eligible coordinate groups have complete coverage in the selected window.
+No API requests or database changes were necessary.
+
+STEP 3 - Pipeline cycle completed.
+
+Integrated pipeline completed successfully.
+
+Cycle duration: 121.98 seconds.
+Waiting 3478.02 seconds for the next cycle...

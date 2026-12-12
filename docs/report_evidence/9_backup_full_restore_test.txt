@@ -1,0 +1,12 @@
+Full restore test of database_backups/air_quality_final_after_step3_20261209_145816.dump
+Restored with pg_restore into a new, empty PostgreSQL instance (postgres (PostgreSQL) 19.0) on 11 December 2026.
+          t           |  count  
+----------------------+---------
+ data_sources         |       4
+ locations            |    4208
+ sensors              |   14663
+ observations         |  424738
+ measurements         | 1109832
+ weather_observations | 1509528
+(6 rows)
+

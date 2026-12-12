@@ -1,0 +1,109 @@
+{
+  "step": "Step 3",
+  "summary": {
+    "v1": {
+      "processed": 200,
+      "observations": 200,
+      "measurements": 530,
+      "errors": 0
+    },
+    "v2": {
+      "processed": 200,
+      "observations": 200,
+      "measurements": 422,
+      "errors": 0
+    }
+  },
+  "issues": [
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P0",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P2",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "P1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N05",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N1",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N25",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N4",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "N10",
+        "value": "nan"
+      }
+    },
+    {
+      "file": "sensor_community_v1_20261124_000831.json",
+      "record_id": 31469634273,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "TS",
+        "value": "nan"
+      }
+    }
+  ]
+}

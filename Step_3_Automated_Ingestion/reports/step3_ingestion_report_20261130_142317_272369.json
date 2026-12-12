@@ -1,0 +1,18 @@
+{
+  "step": "Step 3",
+  "summary": {
+    "v1": {
+      "processed": 100,
+      "observations": 0,
+      "measurements": 0,
+      "errors": 0
+    },
+    "v2": {
+      "processed": 100,
+      "observations": 0,
+      "measurements": 0,
+      "errors": 0
+    }
+  },
+  "issues": []
+}

@@ -1,0 +1,15 @@
+v1_DE_nonfinite_PM 236
+v1_DE_nonfinite_values 2034
+v1_DE_records 413926
+v1_DE_zero_coords 564
+v1_nonfinite_values 7254
+v1_records 1092818
+v1_sr_null 1092416
+v1_zero_coords 1799
+v2_DE_records 183775
+v2_DE_zero_coords 316
+v2_dup_ids_in_file 1894
+v2_records 475062
+v2_sr_null 474873
+v2_zero_coords 769
+[('sensor_community_v2_20261124_000845.json', 68), ('sensor_community_v2_20261124_140717.json', 71), ('sensor_community_v2_20261124_143327.json', 73), ('sensor_community_v2_20261124_152040.json', 69), ('sensor_community_v2_20261125_142019.json', 71)] 27

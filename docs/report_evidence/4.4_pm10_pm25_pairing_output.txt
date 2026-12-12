@@ -1,0 +1,46 @@
+--- PM10 vs PM2.5 recording check: V1, DE, 8 Dec 2026, values 0-1000
+SELECT 15576
+SELECT 7835
+ p1_values | p2_values | observations | both_from_same_obs | only_p2 | only_p1 
+-----------+-----------+--------------+--------------------+---------+---------
+      7741 |      7835 |         7835 |               7741 |      94 |       0
+(1 row)
+
+ p1_greater | equal | p2_greater | avg_p1_paired | avg_p2_paired 
+------------+-------+------------+---------------+---------------
+       7028 |   665 |         48 |         28.17 |         13.51
+(1 row)
+
+ sensor_type | observations | p2_greater 
+-------------+--------------+------------
+ SDS011      |         7370 |         13
+ SPS30       |          251 |          2
+ SEN5x       |           55 |         31
+ PMS5003     |           25 |          0
+ PMS7003     |           22 |          0
+ BME280      |            7 |          0
+ PMS1003     |            5 |          0
+ DS18B20     |            2 |          0
+ HPM         |            2 |          2
+ PPD42NS     |            2 |          0
+(10 rows)
+
+--- Observations with P2 in range but P1 missing/out of range (V1, DE, 8 Dec)
+ sensor_type | obs | min_p1  | max_p1  | min_p2 | max_p2 | avg_p2 
+-------------+-----+---------+---------+--------+--------+--------
+ SDS011      |  94 | 1999.90 | 2266.67 | 999.90 | 999.90 | 999.90
+(1 row)
+
+--- Most common P1/P2 pair among them
+   p1    |   p2   | count 
+---------+--------+-------
+ 1999.90 | 999.90 |    90
+ 2266.67 | 999.90 |     4
+(2 rows)
+
+--- PM2.5 average excluding these 94 observations
+ avg_p2_all_in_range | avg_p2_when_p1_valid 
+---------------------+----------------------
+               25.35 |                13.51
+(1 row)
+

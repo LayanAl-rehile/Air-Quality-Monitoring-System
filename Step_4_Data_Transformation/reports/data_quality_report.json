@@ -1,0 +1,56 @@
+{
+    "generated_at_utc": "2026-12-11T04:28:00.193583+00:00",
+    "scope": {
+        "country_code": "DE",
+        "global_checks": [
+            "Observations with no resolvable location (country unknown)",
+            "Locations with unknown country"
+        ]
+    },
+    "validation_results": {
+        "Total observations": 424738,
+        "Total measurements": 1109832,
+        "Total sensors": 14663,
+        "Total locations": 4208,
+        "Measurements with missing or non-finite values": 0,
+        "PM measurements outside review range (<0 or >1000)": 2719,
+        "German observations missing their own location": 0,
+        "Locations with invalid latitude": 0,
+        "Locations with invalid longitude": 0,
+        "Placeholder (0,0) locations": 0,
+        "Observations with negative sampling rate": 0,
+        "German observations with missing sampling rate": 424738,
+        "Duplicate observations": 0,
+        "Duplicate measurements": 0,
+        "Sensors without sensor type": 0,
+        "Observations whose sensor source differs": 0,
+        "Observations with no resolvable location (country unknown)": 0,
+        "Locations with unknown country": 0
+    },
+    "statuses": {
+        "Total observations": "INFO",
+        "Total measurements": "INFO",
+        "Total sensors": "INFO",
+        "Total locations": "INFO",
+        "Measurements with missing or non-finite values": "PASS",
+        "PM measurements outside review range (<0 or >1000)": "REVIEW",
+        "German observations missing their own location": "PASS",
+        "Locations with invalid latitude": "PASS",
+        "Locations with invalid longitude": "PASS",
+        "Placeholder (0,0) locations": "PASS",
+        "Observations with negative sampling rate": "PASS",
+        "German observations with missing sampling rate": "INFO",
+        "Duplicate observations": "PASS",
+        "Duplicate measurements": "PASS",
+        "Sensors without sensor type": "PASS",
+        "Observations whose sensor source differs": "PASS",
+        "Observations with no resolvable location (country unknown)": "PASS",
+        "Locations with unknown country": "PASS"
+    },
+    "status_definitions": {
+        "INFO": "Informational database count; not a quality failure.",
+        "PASS": "Validation check returned zero issues.",
+        "REVIEW": "One or more records require investigation."
+    },
+    "note": "Germany-specific checks use country_code DE. Global checks include all countries and are reported separately. REVIEW identifies records requiring attention. It does not automatically mean that the entire dataset is invalid."
+}

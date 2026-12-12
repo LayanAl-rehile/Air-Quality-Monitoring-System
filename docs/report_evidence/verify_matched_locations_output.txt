@@ -1,0 +1,37 @@
+SELECT 7166
+--- A. Dashboard KPIs recomputed
+ matched_location_hours | matched_locations | matched_pm_records 
+------------------------+-------------------+--------------------
+                   3599 |              3599 |              15572
+(1 row)
+
+--- B. Distinct hours in matched data
+  observation_hour   | locations | pm_records 
+---------------------+-----------+------------
+ 2026-12-08 16:00:00 |      3599 |      15572
+(1 row)
+
+--- C. Hours per location distribution
+ hours_per_location | locations 
+--------------------+-----------
+                  1 |      3599
+(1 row)
+
+--- D. Unfiltered-by-weather V1 DE on 8 Dec (all records, before matching)
+         hr          | locs |  obs  |         min         |         max         
+---------------------+------+-------+---------------------+---------------------
+ 2026-12-08 16:00:00 | 3900 | 14716 | 2026-12-08 16:14:52 | 2026-12-08 16:20:01
+(1 row)
+
+--- E. PM measurements filtered (dashboard KPI) 
+ count 
+-------
+ 15576
+(1 row)
+
+--- F. DE V1 locations on 8 Dec regardless of PM type
+ count 
+-------
+  3900
+(1 row)
+

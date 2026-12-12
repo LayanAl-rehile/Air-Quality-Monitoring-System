@@ -1,0 +1,5 @@
+identical dup groups 0 differing dup groups 1837
+sensor_community_v2_20261124_000845.json
+31469635822 2026-11-24 00:08:13 61821 92460 [('humidity', '100.00')]
+31469635822 2026-11-24 00:08:13 61821 92460 [('pressure', '102248.05'), ('temperature', '-2.90')]
+split-only groups 1736 groups with conflicting same-type values 101

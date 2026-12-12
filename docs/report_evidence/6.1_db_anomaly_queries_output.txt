@@ -1,0 +1,56 @@
+--- 1. PM outside review range (DE), by type
+ measurement_type | total | neg | gt1000 | v1999_9 | sensors_gt1000 
+------------------+-------+-----+--------+---------+----------------
+ P1               |  2679 |   0 |   2679 |    2456 |            108
+ P2               |    40 |   0 |     40 |       0 |              4
+(2 rows)
+
+--- 1b. distinct sensors / top values >1000
+ measurement_value | count | count 
+-------------------+-------+-------
+           1999.90 |  2456 |    86
+           2266.67 |   136 |     8
+           2250.00 |     8 |     3
+           1958.68 |     6 |     1
+           1777.47 |     4 |     1
+(5 rows)
+
+--- 1c. sensor types of >1000
+ sensor_type | count 
+-------------+-------
+ SDS011      |  2626
+ SPS30       |    80
+ PPD42NS     |    13
+(3 rows)
+
+--- 1d. all PM measurements DE
+ count  
+--------
+ 455156
+(1 row)
+
+--- 1e. zero PM DE
+ count 
+-------
+  9168
+(1 row)
+
+--- 2. cross-source overlap groups
+ count  
+--------
+ 111408
+(1 row)
+
+--- 2b. obs by source
+     source_name     | count  
+---------------------+--------
+ Sensor.Community V1 | 296078
+ Sensor.Community V2 | 128660
+(2 rows)
+
+--- 3. sampling rate null
+ total  | null_sr 
+--------+---------
+ 424738 |  424738
+(1 row)
+

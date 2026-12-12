@@ -1,0 +1,28 @@
+{
+  "step": "Step 3",
+  "summary": {
+    "v1": {
+      "processed": 200,
+      "observations": 180,
+      "measurements": 507,
+      "errors": 0
+    },
+    "v2": {
+      "processed": 200,
+      "observations": 180,
+      "measurements": 372,
+      "errors": 0
+    }
+  },
+  "issues": [
+    {
+      "file": "sensor_community_v1_20261125_142012.json",
+      "record_id": 31487193411,
+      "reason": "Invalid measurement value",
+      "details": {
+        "type": "humidity",
+        "value": "nan"
+      }
+    }
+  ]
+}
