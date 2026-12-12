@@ -27,7 +27,7 @@ All 475 raw/report JSON files parsed successfully. Older dumps, an empty failed 
 
 | Check | Result |
 |---|---:|
-| Python source files syntax-compiled | 45/45 PASS (43 project files plus the 2 report verification scripts in `docs/report_evidence/`) |
+| Python source files syntax-compiled | 44/44 PASS (43 project files plus the 2 report verification scripts in `docs/report_evidence/`) |
 | Step 3 unit tests (validation, API budget/retry) | 11 tests, passed in the Step 3 verification |
 | Step 4 unit tests (transformation, Pandera, quality, historical helpers) | 71 tests, passed in the latest Step 4 run |
 | Step 1 collector retry tests (`src/test_ingest_sensor_data.py`) | 4 tests |
